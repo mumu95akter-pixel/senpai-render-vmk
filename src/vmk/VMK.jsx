@@ -234,6 +234,12 @@ const Cols = ({ o, d }) => {
 // name card for people we do not show: name + one line, b/w-safe, no photo
 const NameCard = ({ o, d }) => {
   const f = useCurrentFrame(); const p = prog(f, 0, 14);
+  if (o.compact) return <AbsoluteFill style={{ justifyContent: o.pos === 'top' ? 'flex-start' : 'flex-end', alignItems: 'center', padding: '46px 0', opacity: p * fadeOut(f, d, 10) }}>
+    <div style={{ background: 'rgba(14,15,18,0.82)', padding: '14px 46px 16px', borderBottom: `4px solid ${o.mute ? '#8A8C94' : ACC}`, textAlign: 'center' }}>
+      <div style={{ fontFamily: serif, fontSize: 58, color: INK, lineHeight: 1.1 }}>{o.text}</div>
+      {o.sub && <T size={22} weight={600} color={DIM} ls="0.3em" style={{ marginTop: 8 }}>{o.sub}</T>}
+    </div>
+  </AbsoluteFill>;
   return <Center style={{ opacity: p * fadeOut(f, d, 10) }}>
     <div style={{ width: 70 * p, height: 4, background: o.mute ? '#8A8C94' : ACC, marginBottom: 34 }} />
     <div style={{ fontFamily: serif, fontSize: o.text.length > 16 ? 110 : 140, color: INK, letterSpacing: '0.01em' }}>{o.text}</div>
@@ -270,6 +276,12 @@ const KIND = {
   stamp: Stamp, quote: Quote, show: Show, era: Era, cmp: Cmp, cols: Cols, namecard: NameCard, headline: Headline, post: Post,
 };
 
+// v2: text over real footage is drawn smaller and lower: [scale, transform origin]
+const COMPACT = {
+  lower: [0.72, '0% 100%'], namecard: [1, '50% 50%'], big: [0.42, '50% 94%'], show: [0.55, '50% 95%'], post: [0.6, '50% 96%'],
+  era: [0.55, '50% 94%'], count: [0.5, '50% 95%'], cols: [0.55, '50% 96%'], words: [0.55, '50% 96%'], top: [0.8, '50% 0%'],
+};
+
 export const ViolentMediaKids = ({ slots, overlays, audio }) => (
   <AbsoluteFill style={{ background: '#000' }}>
     {slots.map((s) => (
@@ -278,7 +290,10 @@ export const ViolentMediaKids = ({ slots, overlays, audio }) => (
     {overlays.map((o, i) => {
       const C = KIND[o.kind];
       const d = o.f1 - o.f0;
-      return <Sequence key={i} from={o.f0} durationInFrames={d} name={`${o.kind} ${o.slot}`}><C o={o} d={d} /></Sequence>;
+      const k = o.compact && COMPACT[o.kind];
+      return <Sequence key={i} from={o.f0} durationInFrames={d} name={`${o.kind} ${o.slot}`}>
+        {k ? <AbsoluteFill style={{ transform: `scale(${k[0]})`, transformOrigin: k[1] }}><C o={o} d={d} /></AbsoluteFill> : <C o={o} d={d} />}
+      </Sequence>;
     })}
     {audio && <Audio src={staticFile(audio)} />}
   </AbsoluteFill>

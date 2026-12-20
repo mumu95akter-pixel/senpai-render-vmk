@@ -11,8 +11,8 @@ jobs:
       COMP: ViolentMediaKids
       ENTRY: src/vmk/index.js
       TOTAL: "34319"
-      NAME: gta6-violent-media-kids
-      TAG: gta6-violent-media-kids-v1
+      NAME: gta6-violent-media-kids-v2
+      TAG: gta6-violent-media-kids-v2
       NODE_OPTIONS: --max-old-space-size=12288
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
