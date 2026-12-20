@@ -1,0 +1,4338 @@
+{
+  "fps": 30,
+  "total_frames": 34319,
+  "total_seconds": 1143.967,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "title": "Cold open",
+      "wav": "public/audio/vo/scene_01.wav",
+      "seconds": 86.43,
+      "start_frame": 0,
+      "frames": 2593,
+      "beats": [
+        {
+          "id": "scene_01_b01",
+          "text": "On a summer night in 2003,",
+          "start_sec": 0.0,
+          "end_sec": 2.48,
+          "start_frame": 0,
+          "end_frame": 74,
+          "frames": 74,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b02",
+          "text": "two boys climbed a hill above a highway in Tennessee.",
+          "start_sec": 2.48,
+          "end_sec": 6.26,
+          "start_frame": 74,
+          "end_frame": 188,
+          "frames": 114,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b03",
+          "text": "One was fifteen.",
+          "start_sec": 6.26,
+          "end_sec": 7.76,
+          "start_frame": 188,
+          "end_frame": 233,
+          "frames": 45,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b04",
+          "text": "The other was thirteen.",
+          "start_sec": 7.76,
+          "end_sec": 9.46,
+          "start_frame": 233,
+          "end_frame": 284,
+          "frames": 51,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b05",
+          "text": "They were carrying their parents' rifles.",
+          "start_sec": 9.46,
+          "end_sec": 12.26,
+          "start_frame": 284,
+          "end_frame": 368,
+          "frames": 84,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b06",
+          "text": "Below them, trucks were rolling down Interstate 40.",
+          "start_sec": 12.26,
+          "end_sec": 15.62,
+          "start_frame": 368,
+          "end_frame": 469,
+          "frames": 101,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b07",
+          "text": "And the boys started shooting at them.",
+          "start_sec": 15.62,
+          "end_sec": 18.98,
+          "start_frame": 469,
+          "end_frame": 569,
+          "frames": 100,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b08",
+          "text": "A forty-five-year-old nurse named Aaron Hamel was hit and killed.",
+          "start_sec": 18.98,
+          "end_sec": 23.38,
+          "start_frame": 569,
+          "end_frame": 701,
+          "frames": 132,
+          "whisper_match": 0.92
+        },
+        {
+          "id": "scene_01_b09",
+          "text": "A nineteen-year-old named Kim Bede was hit in the hip while riding in her boyfriend's car.",
+          "start_sec": 23.38,
+          "end_sec": 28.0,
+          "start_frame": 701,
+          "end_frame": 840,
+          "frames": 139,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b10",
+          "text": "She lived.",
+          "start_sec": 28.0,
+          "end_sec": 29.72,
+          "start_frame": 840,
+          "end_frame": 892,
+          "frames": 52,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b11",
+          "text": "Two days later, the boys confessed.",
+          "start_sec": 29.72,
+          "end_sec": 32.4,
+          "start_frame": 892,
+          "end_frame": 972,
+          "frames": 80,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b12",
+          "text": "And when they explained why they did it, they named a video game.",
+          "start_sec": 32.4,
+          "end_sec": 36.1,
+          "start_frame": 972,
+          "end_frame": 1083,
+          "frames": 111,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b13",
+          "text": "Grand Theft Auto.",
+          "start_sec": 36.1,
+          "end_sec": 38.44,
+          "start_frame": 1083,
+          "end_frame": 1153,
+          "frames": 70,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b14",
+          "text": "23 years later,",
+          "start_sec": 38.44,
+          "end_sec": 39.82,
+          "start_frame": 1153,
+          "end_frame": 1195,
+          "frames": 42,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b15",
+          "text": "the newest Grand Theft Auto had what its publisher called the biggest entertainment",
+          "start_sec": 39.82,
+          "end_sec": 44.06,
+          "start_frame": 1195,
+          "end_frame": 1322,
+          "frames": 127,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b16",
+          "text": "launch in history.",
+          "start_sec": 44.06,
+          "end_sec": 46.1,
+          "start_frame": 1322,
+          "end_frame": 1383,
+          "frames": 61,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b17",
+          "text": "So here's the question every parent is asking again this Christmas.",
+          "start_sec": 46.1,
+          "end_sec": 50.2,
+          "start_frame": 1383,
+          "end_frame": 1506,
+          "frames": 123,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b18",
+          "text": "Can a game or a movie or a TV show",
+          "start_sec": 50.2,
+          "end_sec": 53.72,
+          "start_frame": 1506,
+          "end_frame": 1612,
+          "frames": 106,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b19",
+          "text": "actually turn a kid violent?",
+          "start_sec": 53.72,
+          "end_sec": 56.3,
+          "start_frame": 1612,
+          "end_frame": 1689,
+          "frames": 77,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b20",
+          "text": "The science has an answer.",
+          "start_sec": 56.3,
+          "end_sec": 58.66,
+          "start_frame": 1689,
+          "end_frame": 1760,
+          "frames": 71,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b21",
+          "text": "It's not the one either side wants to hear.",
+          "start_sec": 58.66,
+          "end_sec": 61.42,
+          "start_frame": 1760,
+          "end_frame": 1843,
+          "frames": 83,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b22",
+          "text": "There's a study where people played GTA every single day for two months and nothing",
+          "start_sec": 61.42,
+          "end_sec": 66.42,
+          "start_frame": 1843,
+          "end_frame": 1993,
+          "frames": 150,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b23",
+          "text": "changed.",
+          "start_sec": 66.42,
+          "end_sec": 67.6,
+          "start_frame": 1993,
+          "end_frame": 2028,
+          "frames": 35,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b24",
+          "text": "We'll get to why that didn't settle it.",
+          "start_sec": 67.6,
+          "end_sec": 70.32,
+          "start_frame": 2028,
+          "end_frame": 2110,
+          "frames": 82,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b25",
+          "text": "There's what really happened inside that house in Tennessee,",
+          "start_sec": 70.32,
+          "end_sec": 73.66,
+          "start_frame": 2110,
+          "end_frame": 2210,
+          "frames": 100,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b26",
+          "text": "which almost nobody tells.",
+          "start_sec": 73.66,
+          "end_sec": 76.1,
+          "start_frame": 2210,
+          "end_frame": 2283,
+          "frames": 73,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b27",
+          "text": "And there's one sentence one of those boys said years later that explains this",
+          "start_sec": 76.1,
+          "end_sec": 80.84,
+          "start_frame": 2283,
+          "end_frame": 2425,
+          "frames": 142,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b28",
+          "text": "whole debate better",
+          "start_sec": 80.84,
+          "end_sec": 81.7,
+          "start_frame": 2425,
+          "end_frame": 2451,
+          "frames": 26,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b29",
+          "text": "than any scientist.",
+          "start_sec": 81.7,
+          "end_sec": 83.5,
+          "start_frame": 2451,
+          "end_frame": 2505,
+          "frames": 54,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_01_b30",
+          "text": "I'm Amuse, this is Senpai.",
+          "start_sec": 83.5,
+          "end_sec": 86.43,
+          "start_frame": 2505,
+          "end_frame": 2593,
+          "frames": 88,
+          "whisper_match": 0.8
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "title": "The biggest launch in history",
+      "wav": "public/audio/vo/scene_02.wav",
+      "seconds": 80.255,
+      "start_frame": 2593,
+      "frames": 2408,
+      "beats": [
+        {
+          "id": "scene_02_b01",
+          "text": "On November 19th, 2026,",
+          "start_sec": 0.0,
+          "end_sec": 2.98,
+          "start_frame": 2593,
+          "end_frame": 2682,
+          "frames": 89,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b02",
+          "text": "Grand Theft Auto 6 finally came out.",
+          "start_sec": 2.98,
+          "end_sec": 5.74,
+          "start_frame": 2682,
+          "end_frame": 2765,
+          "frames": 83,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b03",
+          "text": "Rockstar's parent company says it made $3 .79 billion in sales",
+          "start_sec": 5.74,
+          "end_sec": 10.2,
+          "start_frame": 2765,
+          "end_frame": 2899,
+          "frames": 134,
+          "whisper_match": 0.8
+        },
+        {
+          "id": "scene_02_b04",
+          "text": "by the end",
+          "start_sec": 10.2,
+          "end_sec": 10.82,
+          "start_frame": 2899,
+          "end_frame": 2918,
+          "frames": 19,
+          "whisper_match": 0.8
+        },
+        {
+          "id": "scene_02_b05",
+          "text": "of day one.",
+          "start_sec": 10.82,
+          "end_sec": 12.26,
+          "start_frame": 2918,
+          "end_frame": 2961,
+          "frames": 43,
+          "whisper_match": 0.8
+        },
+        {
+          "id": "scene_02_b06",
+          "text": "Thirty-two and a half million copies were sold before it even launched.",
+          "start_sec": 12.26,
+          "end_sec": 16.72,
+          "start_frame": 2961,
+          "end_frame": 3095,
+          "frames": 134,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b07",
+          "text": "For scale,",
+          "start_sec": 16.72,
+          "end_sec": 17.44,
+          "start_frame": 3095,
+          "end_frame": 3116,
+          "frames": 21,
+          "whisper_match": 0.88
+        },
+        {
+          "id": "scene_02_b08",
+          "text": "the biggest opening weekend any movie has ever had was about $1 .2 billion.",
+          "start_sec": 17.44,
+          "end_sec": 22.16,
+          "start_frame": 3116,
+          "end_frame": 3258,
+          "frames": 142,
+          "whisper_match": 0.88
+        },
+        {
+          "id": "scene_02_b09",
+          "text": "This was roughly three times that, in a single day.",
+          "start_sec": 22.16,
+          "end_sec": 25.8,
+          "start_frame": 3258,
+          "end_frame": 3367,
+          "frames": 109,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b10",
+          "text": "And within hours, the warnings started.",
+          "start_sec": 25.8,
+          "end_sec": 28.7,
+          "start_frame": 3367,
+          "end_frame": 3454,
+          "frames": 87,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b11",
+          "text": "A newspaper column in the US urged parents to resist the pressure and steer their kids",
+          "start_sec": 28.7,
+          "end_sec": 33.5,
+          "start_frame": 3454,
+          "end_frame": 3598,
+          "frames": 144,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b12",
+          "text": "away from it.",
+          "start_sec": 33.5,
+          "end_sec": 34.58,
+          "start_frame": 3598,
+          "end_frame": 3630,
+          "frames": 32,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b13",
+          "text": "Police in Texas posted a welcome message for players.",
+          "start_sec": 34.58,
+          "end_sec": 38.06,
+          "start_frame": 3630,
+          "end_frame": 3735,
+          "frames": 105,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b14",
+          "text": "What happens in GTA Six, stays in GTA Six.",
+          "start_sec": 38.06,
+          "end_sec": 41.96,
+          "start_frame": 3735,
+          "end_frame": 3852,
+          "frames": 117,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b15",
+          "text": "Another department reminded everyone that its officers are not NPCs.",
+          "start_sec": 41.96,
+          "end_sec": 46.52,
+          "start_frame": 3852,
+          "end_frame": 3989,
+          "frames": 137,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b16",
+          "text": "It's a joke.",
+          "start_sec": 46.52,
+          "end_sec": 47.56,
+          "start_frame": 3989,
+          "end_frame": 4020,
+          "frames": 31,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b17",
+          "text": "But it's also a very old fear wearing a new outfit.",
+          "start_sec": 47.56,
+          "end_sec": 51.5,
+          "start_frame": 4020,
+          "end_frame": 4138,
+          "frames": 118,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b18",
+          "text": "In the 1950s, it was comic books.",
+          "start_sec": 51.5,
+          "end_sec": 54.26,
+          "start_frame": 4138,
+          "end_frame": 4221,
+          "frames": 83,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b19",
+          "text": "A psychiatrist named Fredric Wertham told the US Senate that crime comics were turning kids into",
+          "start_sec": 54.26,
+          "end_sec": 58.96,
+          "start_frame": 4221,
+          "end_frame": 4362,
+          "frames": 141,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b20",
+          "text": "delinquents.",
+          "start_sec": 58.96,
+          "end_sec": 60.34,
+          "start_frame": 4362,
+          "end_frame": 4403,
+          "frames": 41,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b21",
+          "text": "In 1993, it was Mortal Kombat.",
+          "start_sec": 60.34,
+          "end_sec": 63.22,
+          "start_frame": 4403,
+          "end_frame": 4490,
+          "frames": 87,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b22",
+          "text": "Senators held hearings, and the game industry created its age-rating system the next year.",
+          "start_sec": 63.22,
+          "end_sec": 68.06,
+          "start_frame": 4490,
+          "end_frame": 4635,
+          "frames": 145,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b23",
+          "text": "In 1999, after Columbine, it was Doom.",
+          "start_sec": 68.06,
+          "end_sec": 72.18,
+          "start_frame": 4635,
+          "end_frame": 4758,
+          "frames": 123,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b24",
+          "text": "Every generation gets a new screen, and a new panic.",
+          "start_sec": 72.18,
+          "end_sec": 75.7,
+          "start_frame": 4758,
+          "end_frame": 4864,
+          "frames": 106,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_02_b25",
+          "text": "So this time, let's skip the panic, and look at what the research actually found.",
+          "start_sec": 75.7,
+          "end_sec": 80.255,
+          "start_frame": 4864,
+          "end_frame": 5001,
+          "frames": 137,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "title": "What the science says",
+      "wav": "public/audio/vo/scene_03.wav",
+      "seconds": 76.56,
+      "start_frame": 5001,
+      "frames": 2297,
+      "beats": [
+        {
+          "id": "scene_03_b01",
+          "text": "Start with the biggest psychology body in the world.",
+          "start_sec": 0.0,
+          "end_sec": 2.92,
+          "start_frame": 5001,
+          "end_frame": 5089,
+          "frames": 88,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b02",
+          "text": "In 2020, the American Psychological Association reviewed the research.",
+          "start_sec": 2.92,
+          "end_sec": 6.6,
+          "start_frame": 5089,
+          "end_frame": 5199,
+          "frames": 110,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b03",
+          "text": "And its president put it bluntly.",
+          "start_sec": 6.6,
+          "end_sec": 8.94,
+          "start_frame": 5199,
+          "end_frame": 5269,
+          "frames": 70,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b04",
+          "text": "Attributing violence to video gaming is not scientifically sound.",
+          "start_sec": 8.94,
+          "end_sec": 13.4,
+          "start_frame": 5269,
+          "end_frame": 5403,
+          "frames": 134,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b05",
+          "text": "But here's the part most videos skip.",
+          "start_sec": 13.4,
+          "end_sec": 15.96,
+          "start_frame": 5403,
+          "end_frame": 5480,
+          "frames": 77,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b06",
+          "text": "The same review did find a link.",
+          "start_sec": 15.96,
+          "end_sec": 18.14,
+          "start_frame": 5480,
+          "end_frame": 5545,
+          "frames": 65,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b07",
+          "text": "A small, reliable one, between violent games and aggression.",
+          "start_sec": 18.14,
+          "end_sec": 22.22,
+          "start_frame": 5545,
+          "end_frame": 5668,
+          "frames": 123,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b08",
+          "text": "Aggression to a psychologist means things like yelling,",
+          "start_sec": 22.22,
+          "end_sec": 25.64,
+          "start_frame": 5668,
+          "end_frame": 5770,
+          "frames": 102,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b09",
+          "text": "pushing, being more hostile in a lab test,",
+          "start_sec": 25.64,
+          "end_sec": 28.42,
+          "start_frame": 5770,
+          "end_frame": 5854,
+          "frames": 84,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b10",
+          "text": "Not shooting at strangers.",
+          "start_sec": 28.42,
+          "end_sec": 30.58,
+          "start_frame": 5854,
+          "end_frame": 5918,
+          "frames": 64,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b11",
+          "text": "Then there's that study I mentioned.",
+          "start_sec": 30.58,
+          "end_sec": 32.48,
+          "start_frame": 5918,
+          "end_frame": 5975,
+          "frames": 57,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b12",
+          "text": "In 2018,",
+          "start_sec": 32.48,
+          "end_sec": 33.52,
+          "start_frame": 5975,
+          "end_frame": 6007,
+          "frames": 32,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b13",
+          "text": "researchers at the Max Planck Institute in Berlin split 77 adults into three groups.",
+          "start_sec": 33.52,
+          "end_sec": 38.48,
+          "start_frame": 6007,
+          "end_frame": 6155,
+          "frames": 148,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b14",
+          "text": "One group played GTA Five every day, for two months.",
+          "start_sec": 38.48,
+          "end_sec": 41.84,
+          "start_frame": 6155,
+          "end_frame": 6256,
+          "frames": 101,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b15",
+          "text": "One group played The Sims Three, a game about building a house and going to work.",
+          "start_sec": 41.84,
+          "end_sec": 45.96,
+          "start_frame": 6256,
+          "end_frame": 6380,
+          "frames": 124,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b16",
+          "text": "And one group played nothing.",
+          "start_sec": 45.96,
+          "end_sec": 48.66,
+          "start_frame": 6380,
+          "end_frame": 6461,
+          "frames": 81,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b17",
+          "text": "Then they tested everyone on aggression, empathy, impulsivity, anxiety,",
+          "start_sec": 48.66,
+          "end_sec": 53.14,
+          "start_frame": 6461,
+          "end_frame": 6595,
+          "frames": 134,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b18",
+          "text": "mood.",
+          "start_sec": 53.14,
+          "end_sec": 53.82,
+          "start_frame": 6595,
+          "end_frame": 6616,
+          "frames": 21,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b19",
+          "text": "Two hundred and eight statistical tests.",
+          "start_sec": 53.82,
+          "end_sec": 56.28,
+          "start_frame": 6616,
+          "end_frame": 6689,
+          "frames": 73,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b20",
+          "text": "Nothing meaningful changed.",
+          "start_sec": 56.28,
+          "end_sec": 58.42,
+          "start_frame": 6689,
+          "end_frame": 6754,
+          "frames": 65,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b21",
+          "text": "Two months after they stopped, still nothing.",
+          "start_sec": 58.42,
+          "end_sec": 61.12,
+          "start_frame": 6754,
+          "end_frame": 6835,
+          "frames": 81,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b22",
+          "text": "And zoom out further.",
+          "start_sec": 61.12,
+          "end_sec": 62.44,
+          "start_frame": 6835,
+          "end_frame": 6874,
+          "frames": 39,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b23",
+          "text": "In the US, youth violent crime fell sharply from the mid -1990s on,",
+          "start_sec": 62.44,
+          "end_sec": 66.52,
+          "start_frame": 6874,
+          "end_frame": 6997,
+          "frames": 123,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b24",
+          "text": "during exactly the years games got bloodier and more popular.",
+          "start_sec": 66.52,
+          "end_sec": 70.84,
+          "start_frame": 6997,
+          "end_frame": 7126,
+          "frames": 129,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b25",
+          "text": "So, case closed?",
+          "start_sec": 70.84,
+          "end_sec": 72.72,
+          "start_frame": 7126,
+          "end_frame": 7183,
+          "frames": 57,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b26",
+          "text": "Not quite.",
+          "start_sec": 72.72,
+          "end_sec": 73.84,
+          "start_frame": 7183,
+          "end_frame": 7216,
+          "frames": 33,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_03_b27",
+          "text": "Because look closely at who was in that study.",
+          "start_sec": 73.84,
+          "end_sec": 76.56,
+          "start_frame": 7216,
+          "end_frame": 7298,
+          "frames": 82,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "title": "What the studies can't see",
+      "wav": "public/audio/vo/scene_04.wav",
+      "seconds": 54.97,
+      "start_frame": 7298,
+      "frames": 1649,
+      "beats": [
+        {
+          "id": "scene_04_b01",
+          "text": "The people in the Berlin study were all adults, aged eighteen to forty-five.",
+          "start_sec": 0.0,
+          "end_sec": 4.54,
+          "start_frame": 7298,
+          "end_frame": 7434,
+          "frames": 136,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b02",
+          "text": "That's true of a lot of this research, for a simple reason.",
+          "start_sec": 4.54,
+          "end_sec": 7.96,
+          "start_frame": 7434,
+          "end_frame": 7537,
+          "frames": 103,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b03",
+          "text": "You can't sit a seven-year-old down and make them play GTA every day for two months.",
+          "start_sec": 7.96,
+          "end_sec": 12.78,
+          "start_frame": 7537,
+          "end_frame": 7681,
+          "frames": 144,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b04",
+          "text": "No ethics board would allow it.",
+          "start_sec": 12.78,
+          "end_sec": 14.74,
+          "start_frame": 7681,
+          "end_frame": 7740,
+          "frames": 59,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b05",
+          "text": "So the kids we worry about most are the kids we study least.",
+          "start_sec": 14.74,
+          "end_sec": 19.04,
+          "start_frame": 7740,
+          "end_frame": 7869,
+          "frames": 129,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b06",
+          "text": "There's a second problem.",
+          "start_sec": 19.04,
+          "end_sec": 20.92,
+          "start_frame": 7869,
+          "end_frame": 7926,
+          "frames": 57,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b07",
+          "text": "These studies ask a narrow question.",
+          "start_sec": 20.92,
+          "end_sec": 23.42,
+          "start_frame": 7926,
+          "end_frame": 8001,
+          "frames": 75,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b08",
+          "text": "Does the game make you more aggressive, on average, measured with a questionnaire?",
+          "start_sec": 23.42,
+          "end_sec": 28.2,
+          "start_frame": 8001,
+          "end_frame": 8144,
+          "frames": 143,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b09",
+          "text": "They don't ask a different question.",
+          "start_sec": 28.2,
+          "end_sec": 30.48,
+          "start_frame": 8144,
+          "end_frame": 8212,
+          "frames": 68,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b10",
+          "text": "Did the game put a specific idea in your head?",
+          "start_sec": 30.48,
+          "end_sec": 33.74,
+          "start_frame": 8212,
+          "end_frame": 8310,
+          "frames": 98,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b11",
+          "text": "A study of seventy-seven people can't catch a one-in-a-million event.",
+          "start_sec": 33.74,
+          "end_sec": 37.54,
+          "start_frame": 8310,
+          "end_frame": 8424,
+          "frames": 114,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b12",
+          "text": "And a hill above a highway is a one-in-a-million event.",
+          "start_sec": 37.54,
+          "end_sec": 41.56,
+          "start_frame": 8424,
+          "end_frame": 8545,
+          "frames": 121,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b13",
+          "text": "So that's why the study that found nothing didn't settle anything.",
+          "start_sec": 41.56,
+          "end_sec": 45.5,
+          "start_frame": 8545,
+          "end_frame": 8663,
+          "frames": 118,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b14",
+          "text": "It answered a real question.",
+          "start_sec": 45.5,
+          "end_sec": 47.28,
+          "start_frame": 8663,
+          "end_frame": 8716,
+          "frames": 53,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b15",
+          "text": "Just not the one parents are asking.",
+          "start_sec": 47.28,
+          "end_sec": 49.34,
+          "start_frame": 8716,
+          "end_frame": 8778,
+          "frames": 62,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b16",
+          "text": "To get closer to that one,",
+          "start_sec": 49.34,
+          "end_sec": 50.96,
+          "start_frame": 8778,
+          "end_frame": 8827,
+          "frames": 49,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_04_b17",
+          "text": "we have to look at what young kids actually do after watching a screen.",
+          "start_sec": 50.96,
+          "end_sec": 54.97,
+          "start_frame": 8827,
+          "end_frame": 8947,
+          "frames": 120,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "title": "When kids copy the screen",
+      "wav": "public/audio/vo/scene_05.wav",
+      "seconds": 85.99,
+      "start_frame": 8947,
+      "frames": 2580,
+      "beats": [
+        {
+          "id": "scene_05_b01",
+          "text": "January 2009.",
+          "start_sec": 0.0,
+          "end_sec": 1.82,
+          "start_frame": 8947,
+          "end_frame": 9002,
+          "frames": 55,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b02",
+          "text": "Virginia.",
+          "start_sec": 1.82,
+          "end_sec": 3.5,
+          "start_frame": 9002,
+          "end_frame": 9052,
+          "frames": 50,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b03",
+          "text": "A six-year-old boy misses his school bus.",
+          "start_sec": 3.5,
+          "end_sec": 5.5,
+          "start_frame": 9052,
+          "end_frame": 9112,
+          "frames": 60,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b04",
+          "text": "So he takes his mother's car.",
+          "start_sec": 5.5,
+          "end_sec": 7.88,
+          "start_frame": 9112,
+          "end_frame": 9183,
+          "frames": 71,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b05",
+          "text": "He drives almost six miles before he crashes into an embankment and a utility pole,",
+          "start_sec": 7.88,
+          "end_sec": 12.4,
+          "start_frame": 9183,
+          "end_frame": 9319,
+          "frames": 136,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b06",
+          "text": "about a mile and a half short of his school.",
+          "start_sec": 12.4,
+          "end_sec": 15.14,
+          "start_frame": 9319,
+          "end_frame": 9401,
+          "frames": 82,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b07",
+          "text": "When police asked how a six-year-old knew how to drive, he told them.",
+          "start_sec": 15.14,
+          "end_sec": 18.98,
+          "start_frame": 9401,
+          "end_frame": 9516,
+          "frames": 115,
+          "whisper_match": 0.93
+        },
+        {
+          "id": "scene_05_b08",
+          "text": "Grand Theft Auto, and a monster truck game.",
+          "start_sec": 18.98,
+          "end_sec": 22.14,
+          "start_frame": 9516,
+          "end_frame": 9611,
+          "frames": 95,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b09",
+          "text": "In 2007,",
+          "start_sec": 22.14,
+          "end_sec": 23.4,
+          "start_frame": 9611,
+          "end_frame": 9649,
+          "frames": 38,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b10",
+          "text": "doctors in England published a short paper about five little boys aged three to eight.",
+          "start_sec": 23.4,
+          "end_sec": 28.04,
+          "start_frame": 9649,
+          "end_frame": 9788,
+          "frames": 139,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b11",
+          "text": "All of them were dressed as superheroes.",
+          "start_sec": 28.04,
+          "end_sec": 30.36,
+          "start_frame": 9788,
+          "end_frame": 9858,
+          "frames": 70,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b12",
+          "text": "Mostly Spider-Man.",
+          "start_sec": 30.36,
+          "end_sec": 31.5,
+          "start_frame": 9858,
+          "end_frame": 9892,
+          "frames": 34,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b13",
+          "text": "One Superman.",
+          "start_sec": 31.5,
+          "end_sec": 33.02,
+          "start_frame": 9892,
+          "end_frame": 9938,
+          "frames": 46,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b14",
+          "text": "All of them tried to fly.",
+          "start_sec": 33.02,
+          "end_sec": 35.36,
+          "start_frame": 9938,
+          "end_frame": 10008,
+          "frames": 70,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b15",
+          "text": "None of them had a plan for landing.",
+          "start_sec": 35.36,
+          "end_sec": 37.78,
+          "start_frame": 10008,
+          "end_frame": 10080,
+          "frames": 72,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b16",
+          "text": "The doctors' advice was simple.",
+          "start_sec": 37.78,
+          "end_sec": 39.42,
+          "start_frame": 10080,
+          "end_frame": 10130,
+          "frames": 50,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b17",
+          "text": "A costume can make a small child believe they have powers they don't have.",
+          "start_sec": 39.42,
+          "end_sec": 43.9,
+          "start_frame": 10130,
+          "end_frame": 10264,
+          "frames": 134,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b18",
+          "text": "In 2001,",
+          "start_sec": 43.9,
+          "end_sec": 45.24,
+          "start_frame": 10264,
+          "end_frame": 10304,
+          "frames": 40,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b19",
+          "text": "a 12 -year -old in Florida named Thomas Hitz copied a stunt from MTV's Jackass.",
+          "start_sec": 45.24,
+          "end_sec": 49.9,
+          "start_frame": 10304,
+          "end_frame": 10444,
+          "frames": 140,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b20",
+          "text": "He set his hand on fire, his shirt went up in flames,",
+          "start_sec": 49.9,
+          "end_sec": 53.4,
+          "start_frame": 10444,
+          "end_frame": 10549,
+          "frames": 105,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b21",
+          "text": "and he ended up with second - and third -degree burns and two skin graft surgeries.",
+          "start_sec": 53.4,
+          "end_sec": 58.38,
+          "start_frame": 10549,
+          "end_frame": 10698,
+          "frames": 149,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b22",
+          "text": "And in 2021,",
+          "start_sec": 58.38,
+          "end_sec": 59.8,
+          "start_frame": 10698,
+          "end_frame": 10741,
+          "frames": 43,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b23",
+          "text": "a primary school in Belgium sent a warning to parents.",
+          "start_sec": 59.8,
+          "end_sec": 63.46,
+          "start_frame": 10741,
+          "end_frame": 10851,
+          "frames": 110,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b24",
+          "text": "Kids on the playground were playing red light, green light from Squid Game.",
+          "start_sec": 63.46,
+          "end_sec": 67.8,
+          "start_frame": 10851,
+          "end_frame": 10981,
+          "frames": 130,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b25",
+          "text": "A show rated for adults.",
+          "start_sec": 67.8,
+          "end_sec": 70.3,
+          "start_frame": 10981,
+          "end_frame": 11056,
+          "frames": 75,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b26",
+          "text": "The difference was what happened to whoever lost.",
+          "start_sec": 70.3,
+          "end_sec": 73.04,
+          "start_frame": 11056,
+          "end_frame": 11138,
+          "frames": 82,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b27",
+          "text": "They got beaten up.",
+          "start_sec": 73.04,
+          "end_sec": 74.88,
+          "start_frame": 11138,
+          "end_frame": 11193,
+          "frames": 55,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b28",
+          "text": "It's tempting to think these were unusual kids.",
+          "start_sec": 74.88,
+          "end_sec": 78.06,
+          "start_frame": 11193,
+          "end_frame": 11289,
+          "frames": 96,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b29",
+          "text": "Reckless kids.",
+          "start_sec": 78.06,
+          "end_sec": 79.5,
+          "start_frame": 11289,
+          "end_frame": 11332,
+          "frames": 43,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b30",
+          "text": "Not very bright kids.",
+          "start_sec": 79.5,
+          "end_sec": 81.72,
+          "start_frame": 11332,
+          "end_frame": 11399,
+          "frames": 67,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b31",
+          "text": "They weren't.",
+          "start_sec": 81.72,
+          "end_sec": 82.62,
+          "start_frame": 11399,
+          "end_frame": 11426,
+          "frames": 27,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_05_b32",
+          "text": "They were doing what every normal child is built to do.",
+          "start_sec": 82.62,
+          "end_sec": 85.99,
+          "start_frame": 11426,
+          "end_frame": 11527,
+          "frames": 101,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "title": "Why kids copy",
+      "wav": "public/audio/vo/scene_06.wav",
+      "seconds": 92.92,
+      "start_frame": 11527,
+      "frames": 2788,
+      "beats": [
+        {
+          "id": "scene_06_b01",
+          "text": "In the early 1960s,",
+          "start_sec": 0.0,
+          "end_sec": 1.86,
+          "start_frame": 11527,
+          "end_frame": 11583,
+          "frames": 56,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b02",
+          "text": "a psychologist at Stanford named Albert Bandura ran one of the most",
+          "start_sec": 1.86,
+          "end_sec": 5.96,
+          "start_frame": 11583,
+          "end_frame": 11706,
+          "frames": 123,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b03",
+          "text": "famous experiments in history.",
+          "start_sec": 5.96,
+          "end_sec": 8.48,
+          "start_frame": 11706,
+          "end_frame": 11781,
+          "frames": 75,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b04",
+          "text": "Preschool children watched an adult beat up an inflatable clown doll called",
+          "start_sec": 8.48,
+          "end_sec": 12.74,
+          "start_frame": 11781,
+          "end_frame": 11909,
+          "frames": 128,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b05",
+          "text": "Bobo,",
+          "start_sec": 12.74,
+          "end_sec": 13.9,
+          "start_frame": 11909,
+          "end_frame": 11944,
+          "frames": 35,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b06",
+          "text": "Punching it.",
+          "start_sec": 13.9,
+          "end_sec": 14.84,
+          "start_frame": 11944,
+          "end_frame": 11972,
+          "frames": 28,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b07",
+          "text": "Kicking it.",
+          "start_sec": 14.84,
+          "end_sec": 15.58,
+          "start_frame": 11972,
+          "end_frame": 11994,
+          "frames": 22,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b08",
+          "text": "Hitting it with a mallet.",
+          "start_sec": 15.58,
+          "end_sec": 17.5,
+          "start_frame": 11994,
+          "end_frame": 12052,
+          "frames": 58,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b09",
+          "text": "Then the kids were left alone in a room with the same doll.",
+          "start_sec": 17.5,
+          "end_sec": 21.08,
+          "start_frame": 12052,
+          "end_frame": 12159,
+          "frames": 107,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b10",
+          "text": "Many of them did the exact same thing.",
+          "start_sec": 21.08,
+          "end_sec": 23.3,
+          "start_frame": 12159,
+          "end_frame": 12226,
+          "frames": 67,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b11",
+          "text": "Sometimes the same moves.",
+          "start_sec": 23.3,
+          "end_sec": 24.94,
+          "start_frame": 12226,
+          "end_frame": 12275,
+          "frames": 49,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b12",
+          "text": "Sometimes the same words.",
+          "start_sec": 24.94,
+          "end_sec": 26.28,
+          "start_frame": 12275,
+          "end_frame": 12315,
+          "frames": 40,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b13",
+          "text": "In a follow -up, Bandura showed the violence on a film screen instead,",
+          "start_sec": 26.28,
+          "end_sec": 31.16,
+          "start_frame": 12315,
+          "end_frame": 12462,
+          "frames": 147,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b14",
+          "text": "and even as a cartoon.",
+          "start_sec": 31.16,
+          "end_sec": 32.92,
+          "start_frame": 12462,
+          "end_frame": 12515,
+          "frames": 53,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b15",
+          "text": "The kids still copied it.",
+          "start_sec": 32.92,
+          "end_sec": 35.04,
+          "start_frame": 12515,
+          "end_frame": 12578,
+          "frames": 63,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b16",
+          "text": "Kids learn by watching.",
+          "start_sec": 35.04,
+          "end_sec": 37.06,
+          "start_frame": 12578,
+          "end_frame": 12639,
+          "frames": 61,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b17",
+          "text": "That's not a flaw.",
+          "start_sec": 37.06,
+          "end_sec": 38.04,
+          "start_frame": 12639,
+          "end_frame": 12668,
+          "frames": 29,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b18",
+          "text": "That's how they learn to talk, to walk, to use a spoon.",
+          "start_sec": 38.04,
+          "end_sec": 42.24,
+          "start_frame": 12668,
+          "end_frame": 12794,
+          "frames": 126,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b19",
+          "text": "Now add a second piece.",
+          "start_sec": 42.24,
+          "end_sec": 44.26,
+          "start_frame": 12794,
+          "end_frame": 12855,
+          "frames": 61,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b20",
+          "text": "Young children don't fully understand what's real on a screen.",
+          "start_sec": 44.26,
+          "end_sec": 47.74,
+          "start_frame": 12855,
+          "end_frame": 12959,
+          "frames": 104,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b21",
+          "text": "In one study,",
+          "start_sec": 47.74,
+          "end_sec": 48.74,
+          "start_frame": 12959,
+          "end_frame": 12989,
+          "frames": 30,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b22",
+          "text": "four -year -olds watching live -action TV thought almost half of the impossible things",
+          "start_sec": 48.74,
+          "end_sec": 53.02,
+          "start_frame": 12989,
+          "end_frame": 13118,
+          "frames": 129,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b23",
+          "text": "they saw could really happen.",
+          "start_sec": 53.02,
+          "end_sec": 54.7,
+          "start_frame": 13118,
+          "end_frame": 13168,
+          "frames": 50,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b24",
+          "text": "Most kids only judge it like adults at around six.",
+          "start_sec": 54.7,
+          "end_sec": 58.84,
+          "start_frame": 13168,
+          "end_frame": 13292,
+          "frames": 124,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b25",
+          "text": "Put the two together.",
+          "start_sec": 58.84,
+          "end_sec": 60.14,
+          "start_frame": 13292,
+          "end_frame": 13331,
+          "frames": 39,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b26",
+          "text": "A child sees a hero fly.",
+          "start_sec": 60.14,
+          "end_sec": 62.14,
+          "start_frame": 13331,
+          "end_frame": 13391,
+          "frames": 60,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b27",
+          "text": "Believes it.",
+          "start_sec": 62.14,
+          "end_sec": 63.4,
+          "start_frame": 13391,
+          "end_frame": 13429,
+          "frames": 38,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b28",
+          "text": "Copies it.",
+          "start_sec": 63.4,
+          "end_sec": 64.82,
+          "start_frame": 13429,
+          "end_frame": 13472,
+          "frames": 43,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b29",
+          "text": "From inside that child's head, jumping off a balcony isn't crazy.",
+          "start_sec": 64.82,
+          "end_sec": 68.78,
+          "start_frame": 13472,
+          "end_frame": 13590,
+          "frames": 118,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b30",
+          "text": "It's logical.",
+          "start_sec": 68.78,
+          "end_sec": 70.36,
+          "start_frame": 13590,
+          "end_frame": 13638,
+          "frames": 48,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b31",
+          "text": "That's exactly why ratings exist.",
+          "start_sec": 70.36,
+          "end_sec": 73.24,
+          "start_frame": 13638,
+          "end_frame": 13724,
+          "frames": 86,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b32",
+          "text": "In the US, most superhero movies are rated PG-13.",
+          "start_sec": 73.24,
+          "end_sec": 76.92,
+          "start_frame": 13724,
+          "end_frame": 13835,
+          "frames": 111,
+          "whisper_match": 0.8
+        },
+        {
+          "id": "scene_06_b33",
+          "text": "In Britain, most are twelve A.",
+          "start_sec": 76.92,
+          "end_sec": 79.12,
+          "start_frame": 13835,
+          "end_frame": 13901,
+          "frames": 66,
+          "whisper_match": 0.67
+        },
+        {
+          "id": "scene_06_b34",
+          "text": "They're not meant for small children without a parent.",
+          "start_sec": 79.12,
+          "end_sec": 81.58,
+          "start_frame": 13901,
+          "end_frame": 13974,
+          "frames": 73,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b35",
+          "text": "And Grand Theft Auto?",
+          "start_sec": 81.58,
+          "end_sec": 83.78,
+          "start_frame": 13974,
+          "end_frame": 14040,
+          "frames": 66,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b36",
+          "text": "In America it's rated M, seventeen and up.",
+          "start_sec": 83.78,
+          "end_sec": 86.84,
+          "start_frame": 14040,
+          "end_frame": 14132,
+          "frames": 92,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b37",
+          "text": "In Europe it's PEGI eighteen.",
+          "start_sec": 86.84,
+          "end_sec": 89.46,
+          "start_frame": 14132,
+          "end_frame": 14211,
+          "frames": 79,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_06_b38",
+          "text": "Which would matter a lot more, if kids actually followed it.",
+          "start_sec": 89.46,
+          "end_sec": 92.92,
+          "start_frame": 14211,
+          "end_frame": 14315,
+          "frames": 104,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "title": "The rating on the box",
+      "wav": "public/audio/vo/scene_07.wav",
+      "seconds": 71.9,
+      "start_frame": 14315,
+      "frames": 2157,
+      "beats": [
+        {
+          "id": "scene_07_b01",
+          "text": "In 2007,",
+          "start_sec": 0.0,
+          "end_sec": 1.38,
+          "start_frame": 14315,
+          "end_frame": 14356,
+          "frames": 41,
+          "whisper_match": 0.89
+        },
+        {
+          "id": "scene_07_b02",
+          "text": "researchers from Massachusetts General Hospital and Harvard surveyed more than 1",
+          "start_sec": 1.38,
+          "end_sec": 5.88,
+          "start_frame": 14356,
+          "end_frame": 14491,
+          "frames": 135,
+          "whisper_match": 0.89
+        },
+        {
+          "id": "scene_07_b03",
+          "text": ",200 seventh and eighth graders,",
+          "start_sec": 5.88,
+          "end_sec": 8.06,
+          "start_frame": 14491,
+          "end_frame": 14557,
+          "frames": 66,
+          "whisper_match": 0.89
+        },
+        {
+          "id": "scene_07_b04",
+          "text": "Kids aged twelve to fourteen.",
+          "start_sec": 8.06,
+          "end_sec": 10.2,
+          "start_frame": 14557,
+          "end_frame": 14621,
+          "frames": 64,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b05",
+          "text": "Two -thirds of the boys said they'd played at least one M -rated game a lot in the",
+          "start_sec": 10.2,
+          "end_sec": 15.1,
+          "start_frame": 14621,
+          "end_frame": 14768,
+          "frames": 147,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b06",
+          "text": "past six months.",
+          "start_sec": 15.1,
+          "end_sec": 16.42,
+          "start_frame": 14768,
+          "end_frame": 14808,
+          "frames": 40,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b07",
+          "text": "More than one in four girls said the same.",
+          "start_sec": 16.42,
+          "end_sec": 19.52,
+          "start_frame": 14808,
+          "end_frame": 14901,
+          "frames": 93,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b08",
+          "text": "The single most popular series among the boys?",
+          "start_sec": 19.52,
+          "end_sec": 22.3,
+          "start_frame": 14901,
+          "end_frame": 14984,
+          "frames": 83,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b09",
+          "text": "Grand Theft Auto.",
+          "start_sec": 22.3,
+          "end_sec": 23.88,
+          "start_frame": 14984,
+          "end_frame": 15031,
+          "frames": 47,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b10",
+          "text": "One in five girls played it a lot, too.",
+          "start_sec": 23.88,
+          "end_sec": 26.5,
+          "start_frame": 15031,
+          "end_frame": 15110,
+          "frames": 79,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b11",
+          "text": "Nearly twenty years later, it hasn't really changed.",
+          "start_sec": 26.5,
+          "end_sec": 29.8,
+          "start_frame": 15110,
+          "end_frame": 15209,
+          "frames": 99,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b12",
+          "text": "This October,",
+          "start_sec": 29.8,
+          "end_sec": 30.58,
+          "start_frame": 15209,
+          "end_frame": 15232,
+          "frames": 23,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b13",
+          "text": "Britain's media regulator reported that more than half of young gamers play online with people",
+          "start_sec": 30.58,
+          "end_sec": 35.26,
+          "start_frame": 15232,
+          "end_frame": 15373,
+          "frames": 141,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b14",
+          "text": "they've never met in person.",
+          "start_sec": 35.26,
+          "end_sec": 37.18,
+          "start_frame": 15373,
+          "end_frame": 15430,
+          "frames": 57,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b15",
+          "text": "The boys in Tennessee were no different.",
+          "start_sec": 37.18,
+          "end_sec": 39.24,
+          "start_frame": 15430,
+          "end_frame": 15492,
+          "frames": 62,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b16",
+          "text": "The 13 -year -old got Grand Theft Auto 3 as a birthday present from his 19 -year -old",
+          "start_sec": 39.24,
+          "end_sec": 43.5,
+          "start_frame": 15492,
+          "end_frame": 15620,
+          "frames": 128,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b17",
+          "text": "stepbrother.",
+          "start_sec": 43.5,
+          "end_sec": 44.42,
+          "start_frame": 15620,
+          "end_frame": 15648,
+          "frames": 28,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b18",
+          "text": "The fifteen-year-old's mother saw how violent it was.",
+          "start_sec": 44.42,
+          "end_sec": 47.12,
+          "start_frame": 15648,
+          "end_frame": 15729,
+          "frames": 81,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b19",
+          "text": "She didn't love it.",
+          "start_sec": 47.12,
+          "end_sec": 48.66,
+          "start_frame": 15729,
+          "end_frame": 15775,
+          "frames": 46,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b20",
+          "text": "so she sat them down and told them something like,",
+          "start_sec": 48.66,
+          "end_sec": 50.92,
+          "start_frame": 15775,
+          "end_frame": 15843,
+          "frames": 68,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b21",
+          "text": "you realize this is virtual reality,",
+          "start_sec": 50.92,
+          "end_sec": 53.86,
+          "start_frame": 15843,
+          "end_frame": 15931,
+          "frames": 88,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b22",
+          "text": "not reality.",
+          "start_sec": 53.86,
+          "end_sec": 55.42,
+          "start_frame": 15931,
+          "end_frame": 15978,
+          "frames": 47,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b23",
+          "text": "The boys nodded.",
+          "start_sec": 55.42,
+          "end_sec": 56.2,
+          "start_frame": 15978,
+          "end_frame": 16001,
+          "frames": 23,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b24",
+          "text": "And went back to playing.",
+          "start_sec": 56.2,
+          "end_sec": 58.18,
+          "start_frame": 16001,
+          "end_frame": 16060,
+          "frames": 59,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b25",
+          "text": "And here's the thing.",
+          "start_sec": 58.18,
+          "end_sec": 59.34,
+          "start_frame": 16060,
+          "end_frame": 16095,
+          "frames": 35,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b26",
+          "text": "They did know the difference.",
+          "start_sec": 59.34,
+          "end_sec": 61.12,
+          "start_frame": 16095,
+          "end_frame": 16149,
+          "frames": 54,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b27",
+          "text": "Teenagers aren't preschoolers.",
+          "start_sec": 61.12,
+          "end_sec": 62.5,
+          "start_frame": 16149,
+          "end_frame": 16190,
+          "frames": 41,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b28",
+          "text": "They don't think the screen is real.",
+          "start_sec": 62.5,
+          "end_sec": 64.58,
+          "start_frame": 16190,
+          "end_frame": 16252,
+          "frames": 62,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b29",
+          "text": "So if a teenager knows it's fiction,",
+          "start_sec": 64.58,
+          "end_sec": 67.02,
+          "start_frame": 16252,
+          "end_frame": 16326,
+          "frames": 74,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b30",
+          "text": "how can fiction still change what they do?",
+          "start_sec": 67.02,
+          "end_sec": 69.6,
+          "start_frame": 16326,
+          "end_frame": 16403,
+          "frames": 77,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_07_b31",
+          "text": "The best answer comes from adults.",
+          "start_sec": 69.6,
+          "end_sec": 71.9,
+          "start_frame": 16403,
+          "end_frame": 16472,
+          "frames": 69,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_08",
+      "title": "Grown-ups copy too",
+      "wav": "public/audio/vo/scene_08.wav",
+      "seconds": 85.085,
+      "start_frame": 16472,
+      "frames": 2553,
+      "beats": [
+        {
+          "id": "scene_08_b01",
+          "text": "A Harvard doctor named Anupam Jena wanted to know if Fast and Furious movies make",
+          "start_sec": 0.0,
+          "end_sec": 4.92,
+          "start_frame": 16472,
+          "end_frame": 16620,
+          "frames": 148,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b02",
+          "text": "people drive faster,",
+          "start_sec": 4.92,
+          "end_sec": 6.32,
+          "start_frame": 16620,
+          "end_frame": 16662,
+          "frames": 42,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b03",
+          "text": "so he looked at almost 193 ,000 speeding tickets from Montgomery County,",
+          "start_sec": 6.32,
+          "end_sec": 11.28,
+          "start_frame": 16662,
+          "end_frame": 16810,
+          "frames": 148,
+          "whisper_match": 0.95
+        },
+        {
+          "id": "scene_08_b04",
+          "text": "Maryland between 2012 and 2017.",
+          "start_sec": 11.28,
+          "end_sec": 14.28,
+          "start_frame": 16810,
+          "end_frame": 16900,
+          "frames": 90,
+          "whisper_match": 0.95
+        },
+        {
+          "id": "scene_08_b05",
+          "text": "He compared the three weekends before each Fast and Furious film came out with the three weekends",
+          "start_sec": 14.28,
+          "end_sec": 18.82,
+          "start_frame": 16900,
+          "end_frame": 17037,
+          "frames": 137,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b06",
+          "text": "after.",
+          "start_sec": 18.82,
+          "end_sec": 20.36,
+          "start_frame": 17037,
+          "end_frame": 17083,
+          "frames": 46,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b07",
+          "text": "After the movies, the average ticketed driver was going about three miles an hour faster.",
+          "start_sec": 20.36,
+          "end_sec": 24.96,
+          "start_frame": 17083,
+          "end_frame": 17221,
+          "frames": 138,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b08",
+          "text": "And the extreme speeders,",
+          "start_sec": 24.96,
+          "end_sec": 27.68,
+          "start_frame": 17221,
+          "end_frame": 17302,
+          "frames": 81,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b09",
+          "text": "people going 40 miles an hour or more over the limit, more than doubled.",
+          "start_sec": 27.68,
+          "end_sec": 32.38,
+          "start_frame": 17302,
+          "end_frame": 17443,
+          "frames": 141,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b10",
+          "text": "They were clustered around movie theaters.",
+          "start_sec": 32.38,
+          "end_sec": 35.26,
+          "start_frame": 17443,
+          "end_frame": 17530,
+          "frames": 87,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b11",
+          "text": "These weren't kids.",
+          "start_sec": 35.26,
+          "end_sec": 36.42,
+          "start_frame": 17530,
+          "end_frame": 17565,
+          "frames": 35,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b12",
+          "text": "these were adults who knew perfectly well that Vin Diesel is not a real person in a",
+          "start_sec": 36.42,
+          "end_sec": 41.28,
+          "start_frame": 17565,
+          "end_frame": 17710,
+          "frames": 145,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b13",
+          "text": "real chase.",
+          "start_sec": 41.28,
+          "end_sec": 42.44,
+          "start_frame": 17710,
+          "end_frame": 17745,
+          "frames": 35,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b14",
+          "text": "It wasn't confusion.",
+          "start_sec": 42.44,
+          "end_sec": 44.14,
+          "start_frame": 17745,
+          "end_frame": 17796,
+          "frames": 51,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b15",
+          "text": "It was something quieter.",
+          "start_sec": 44.14,
+          "end_sec": 45.74,
+          "start_frame": 17796,
+          "end_frame": 17844,
+          "frames": 48,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b16",
+          "text": "For a little while after the movie, driving fast just felt more normal.",
+          "start_sec": 45.74,
+          "end_sec": 50.24,
+          "start_frame": 17844,
+          "end_frame": 17979,
+          "frames": 135,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b17",
+          "text": "More cool.",
+          "start_sec": 50.24,
+          "end_sec": 51.2,
+          "start_frame": 17979,
+          "end_frame": 18008,
+          "frames": 29,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b18",
+          "text": "We've seen the same thing with cigarettes.",
+          "start_sec": 51.2,
+          "end_sec": 53.2,
+          "start_frame": 18008,
+          "end_frame": 18068,
+          "frames": 60,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b19",
+          "text": "In 2012,",
+          "start_sec": 53.2,
+          "end_sec": 54.68,
+          "start_frame": 18068,
+          "end_frame": 18112,
+          "frames": 44,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b20",
+          "text": "the US Surgeon General concluded that seeing smoking in movies causes",
+          "start_sec": 54.68,
+          "end_sec": 58.8,
+          "start_frame": 18112,
+          "end_frame": 18236,
+          "frames": 124,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b21",
+          "text": "young people to start smoking.",
+          "start_sec": 58.8,
+          "end_sec": 60.84,
+          "start_frame": 18236,
+          "end_frame": 18297,
+          "frames": 61,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b22",
+          "text": "Causes.",
+          "start_sec": 60.84,
+          "end_sec": 61.56,
+          "start_frame": 18297,
+          "end_frame": 18319,
+          "frames": 22,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b23",
+          "text": "Not just linked to.",
+          "start_sec": 61.56,
+          "end_sec": 63.32,
+          "start_frame": 18319,
+          "end_frame": 18372,
+          "frames": 53,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b24",
+          "text": "And a researcher at the University of Michigan showed women scenes from romantic comedies",
+          "start_sec": 63.32,
+          "end_sec": 67.9,
+          "start_frame": 18372,
+          "end_frame": 18509,
+          "frames": 137,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b25",
+          "text": "where a man won't",
+          "start_sec": 67.9,
+          "end_sec": 68.9,
+          "start_frame": 18509,
+          "end_frame": 18539,
+          "frames": 30,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b26",
+          "text": "take no for an answer.",
+          "start_sec": 68.9,
+          "end_sec": 70.7,
+          "start_frame": 18539,
+          "end_frame": 18593,
+          "frames": 54,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b27",
+          "text": "Afterwards, they were more likely to accept stalking myths,",
+          "start_sec": 70.7,
+          "end_sec": 74.14,
+          "start_frame": 18593,
+          "end_frame": 18696,
+          "frames": 103,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b28",
+          "text": "like if he keeps following her, it just means he loves her.",
+          "start_sec": 74.14,
+          "end_sec": 77.64,
+          "start_frame": 18696,
+          "end_frame": 18801,
+          "frames": 105,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b29",
+          "text": "So the screen doesn't need to fool you,",
+          "start_sec": 77.64,
+          "end_sec": 79.84,
+          "start_frame": 18801,
+          "end_frame": 18867,
+          "frames": 66,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b30",
+          "text": "It just needs to change what feels normal.",
+          "start_sec": 79.84,
+          "end_sec": 82.32,
+          "start_frame": 18867,
+          "end_frame": 18942,
+          "frames": 75,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_08_b31",
+          "text": "And that works in both directions.",
+          "start_sec": 82.32,
+          "end_sec": 85.085,
+          "start_frame": 18942,
+          "end_frame": 19025,
+          "frames": 83,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_09",
+      "title": "The good side of the same power",
+      "wav": "public/audio/vo/scene_09.wav",
+      "seconds": 86.965,
+      "start_frame": 19025,
+      "frames": 2609,
+      "beats": [
+        {
+          "id": "scene_09_b01",
+          "text": "In 2016, Disney released Queen of Katwe.",
+          "start_sec": 0.0,
+          "end_sec": 3.86,
+          "start_frame": 19025,
+          "end_frame": 19141,
+          "frames": 116,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b02",
+          "text": "the true story of Fiona Matesi,",
+          "start_sec": 3.86,
+          "end_sec": 5.94,
+          "start_frame": 19141,
+          "end_frame": 19203,
+          "frames": 62,
+          "whisper_match": 0.89
+        },
+        {
+          "id": "scene_09_b03",
+          "text": "a girl from a slum in Kampala who became a chess champion.",
+          "start_sec": 5.94,
+          "end_sec": 9.9,
+          "start_frame": 19203,
+          "end_frame": 19322,
+          "frames": 119,
+          "whisper_match": 0.89
+        },
+        {
+          "id": "scene_09_b04",
+          "text": "An Oxford researcher named Emma Riley ran an experiment in Uganda.",
+          "start_sec": 9.9,
+          "end_sec": 13.52,
+          "start_frame": 19322,
+          "end_frame": 19431,
+          "frames": 109,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b05",
+          "text": "about 1 ,500 secondary school students in Kampala,",
+          "start_sec": 13.52,
+          "end_sec": 17.34,
+          "start_frame": 19431,
+          "end_frame": 19545,
+          "frames": 114,
+          "whisper_match": 0.85
+        },
+        {
+          "id": "scene_09_b06",
+          "text": "right before their national exams.",
+          "start_sec": 17.34,
+          "end_sec": 19.44,
+          "start_frame": 19545,
+          "end_frame": 19608,
+          "frames": 63,
+          "whisper_match": 0.85
+        },
+        {
+          "id": "scene_09_b07",
+          "text": "Half of them were taken to see Queen of Katwe.",
+          "start_sec": 19.44,
+          "end_sec": 21.82,
+          "start_frame": 19608,
+          "end_frame": 19680,
+          "frames": 72,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b08",
+          "text": "the other half saw a fantasy adventure movie Miss Peregrine's Home for Peculiar",
+          "start_sec": 21.82,
+          "end_sec": 26.12,
+          "start_frame": 19680,
+          "end_frame": 19809,
+          "frames": 129,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b09",
+          "text": "Children.",
+          "start_sec": 26.12,
+          "end_sec": 27.0,
+          "start_frame": 19809,
+          "end_frame": 19835,
+          "frames": 26,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b10",
+          "text": "Among the younger students,",
+          "start_sec": 27.0,
+          "end_sec": 28.98,
+          "start_frame": 19835,
+          "end_frame": 19894,
+          "frames": 59,
+          "whisper_match": 0.94
+        },
+        {
+          "id": "scene_09_b11",
+          "text": "84 % of the Queen of Katwe group passed the math exam, and",
+          "start_sec": 28.98,
+          "end_sec": 32.5,
+          "start_frame": 19894,
+          "end_frame": 20000,
+          "frames": 106,
+          "whisper_match": 0.94
+        },
+        {
+          "id": "scene_09_b12",
+          "text": "In the other group, seventy-three percent.",
+          "start_sec": 32.5,
+          "end_sec": 34.88,
+          "start_frame": 20000,
+          "end_frame": 20071,
+          "frames": 71,
+          "whisper_match": 0.86
+        },
+        {
+          "id": "scene_09_b13",
+          "text": "Eleven points.",
+          "start_sec": 34.88,
+          "end_sec": 36.14,
+          "start_frame": 20071,
+          "end_frame": 20109,
+          "frames": 38,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b14",
+          "text": "From one movie.",
+          "start_sec": 36.14,
+          "end_sec": 37.56,
+          "start_frame": 20109,
+          "end_frame": 20152,
+          "frames": 43,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b15",
+          "text": "And the effect was biggest for girls, and for students who'd been struggling.",
+          "start_sec": 37.56,
+          "end_sec": 41.66,
+          "start_frame": 20152,
+          "end_frame": 20275,
+          "frames": 123,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b16",
+          "text": "Games can do it too.",
+          "start_sec": 41.66,
+          "end_sec": 42.94,
+          "start_frame": 20275,
+          "end_frame": 20313,
+          "frames": 38,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b17",
+          "text": "In 2008, a trial across 34 hospitals in the US,",
+          "start_sec": 42.94,
+          "end_sec": 46.66,
+          "start_frame": 20313,
+          "end_frame": 20425,
+          "frames": 112,
+          "whisper_match": 0.94
+        },
+        {
+          "id": "scene_09_b18",
+          "text": "Canada, and Australia gave young cancer patients a game called Remission,",
+          "start_sec": 46.66,
+          "end_sec": 51.36,
+          "start_frame": 20425,
+          "end_frame": 20566,
+          "frames": 141,
+          "whisper_match": 0.94
+        },
+        {
+          "id": "scene_09_b19",
+          "text": "where you fly a tiny robot through the body blasting cancer cells.",
+          "start_sec": 51.36,
+          "end_sec": 55.32,
+          "start_frame": 20566,
+          "end_frame": 20685,
+          "frames": 119,
+          "whisper_match": 0.94
+        },
+        {
+          "id": "scene_09_b20",
+          "text": "The patients who played it took their medication more consistently.",
+          "start_sec": 55.32,
+          "end_sec": 58.86,
+          "start_frame": 20685,
+          "end_frame": 20791,
+          "frames": 106,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b21",
+          "text": "And blood tests proved it.",
+          "start_sec": 58.86,
+          "end_sec": 60.74,
+          "start_frame": 20791,
+          "end_frame": 20847,
+          "frames": 56,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b22",
+          "text": "And when Netflix released The Queen's Gambit in 2020,",
+          "start_sec": 60.74,
+          "end_sec": 63.96,
+          "start_frame": 20847,
+          "end_frame": 20944,
+          "frames": 97,
+          "whisper_match": 0.88
+        },
+        {
+          "id": "scene_09_b23",
+          "text": "one big American game maker said its chess sales jumped more than 1 ,000%.",
+          "start_sec": 63.96,
+          "end_sec": 68.3,
+          "start_frame": 20944,
+          "end_frame": 21074,
+          "frames": 130,
+          "whisper_match": 0.88
+        },
+        {
+          "id": "scene_09_b24",
+          "text": "eBay said chess set sales rose two hundred and fifteen percent.",
+          "start_sec": 68.3,
+          "end_sec": 72.48,
+          "start_frame": 21074,
+          "end_frame": 21199,
+          "frames": 125,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b25",
+          "text": "So this is the real picture.",
+          "start_sec": 72.48,
+          "end_sec": 74.72,
+          "start_frame": 21199,
+          "end_frame": 21267,
+          "frames": 68,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b26",
+          "text": "Screens move people.",
+          "start_sec": 74.72,
+          "end_sec": 76.6,
+          "start_frame": 21267,
+          "end_frame": 21323,
+          "frames": 56,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b27",
+          "text": "Toward chess.",
+          "start_sec": 76.6,
+          "end_sec": 77.56,
+          "start_frame": 21323,
+          "end_frame": 21352,
+          "frames": 29,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b28",
+          "text": "Toward school.",
+          "start_sec": 77.56,
+          "end_sec": 78.52,
+          "start_frame": 21352,
+          "end_frame": 21381,
+          "frames": 29,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b29",
+          "text": "Toward taking their medicine.",
+          "start_sec": 78.52,
+          "end_sec": 80.06,
+          "start_frame": 21381,
+          "end_frame": 21427,
+          "frames": 46,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b30",
+          "text": "It would be very strange if that power only ever worked for good.",
+          "start_sec": 80.06,
+          "end_sec": 83.56,
+          "start_frame": 21427,
+          "end_frame": 21532,
+          "frames": 105,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_09_b31",
+          "text": "But that leaves the biggest question of all.",
+          "start_sec": 83.56,
+          "end_sec": 86.965,
+          "start_frame": 21532,
+          "end_frame": 21634,
+          "frames": 102,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_10",
+      "title": "The spark and the room",
+      "wav": "public/audio/vo/scene_10.wav",
+      "seconds": 83.71,
+      "start_frame": 21634,
+      "frames": 2511,
+      "beats": [
+        {
+          "id": "scene_10_b01",
+          "text": "Hundreds of millions of people have played Grand Theft Auto.",
+          "start_sec": 0.0,
+          "end_sec": 3.44,
+          "start_frame": 21634,
+          "end_frame": 21737,
+          "frames": 103,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b02",
+          "text": "Almost none of them have ever shot at anyone.",
+          "start_sec": 3.44,
+          "end_sec": 6.76,
+          "start_frame": 21737,
+          "end_frame": 21837,
+          "frames": 100,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b03",
+          "text": "Millions of kids watched Superman.",
+          "start_sec": 6.76,
+          "end_sec": 8.84,
+          "start_frame": 21837,
+          "end_frame": 21899,
+          "frames": 62,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b04",
+          "text": "Most of them never jumped off anything higher than a sofa.",
+          "start_sec": 8.84,
+          "end_sec": 12.34,
+          "start_frame": 21899,
+          "end_frame": 22004,
+          "frames": 105,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b05",
+          "text": "So if screens really work on us,",
+          "start_sec": 12.34,
+          "end_sec": 14.4,
+          "start_frame": 22004,
+          "end_frame": 22066,
+          "frames": 62,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b06",
+          "text": "why does almost nobody copy the worst of it?",
+          "start_sec": 14.4,
+          "end_sec": 17.44,
+          "start_frame": 22066,
+          "end_frame": 22157,
+          "frames": 91,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b07",
+          "text": "Here's the simplest way to think about it.",
+          "start_sec": 17.44,
+          "end_sec": 19.88,
+          "start_frame": 22157,
+          "end_frame": 22230,
+          "frames": 73,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b08",
+          "text": "A screen hands you a spark.",
+          "start_sec": 19.88,
+          "end_sec": 22.2,
+          "start_frame": 22230,
+          "end_frame": 22300,
+          "frames": 70,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b09",
+          "text": "An idea.",
+          "start_sec": 22.2,
+          "end_sec": 23.3,
+          "start_frame": 22300,
+          "end_frame": 22333,
+          "frames": 33,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b10",
+          "text": "Driving fast looks fun.",
+          "start_sec": 23.3,
+          "end_sec": 25.26,
+          "start_frame": 22333,
+          "end_frame": 22392,
+          "frames": 59,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b11",
+          "text": "Chess looks exciting.",
+          "start_sec": 25.26,
+          "end_sec": 26.9,
+          "start_frame": 22392,
+          "end_frame": 22441,
+          "frames": 49,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b12",
+          "text": "Flying looks possible.",
+          "start_sec": 26.9,
+          "end_sec": 28.78,
+          "start_frame": 22441,
+          "end_frame": 22497,
+          "frames": 56,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b13",
+          "text": "But a spark on its own does nothing.",
+          "start_sec": 28.78,
+          "end_sec": 31.34,
+          "start_frame": 22497,
+          "end_frame": 22574,
+          "frames": 77,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b14",
+          "text": "What happens next depends on the room it lands in.",
+          "start_sec": 31.34,
+          "end_sec": 34.96,
+          "start_frame": 22574,
+          "end_frame": 22683,
+          "frames": 109,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b15",
+          "text": "Is the thing you need within reach?",
+          "start_sec": 34.96,
+          "end_sec": 37.08,
+          "start_frame": 22683,
+          "end_frame": 22746,
+          "frames": 63,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b16",
+          "text": "A car, a chessboard, a gun.",
+          "start_sec": 37.08,
+          "end_sec": 39.8,
+          "start_frame": 22746,
+          "end_frame": 22828,
+          "frames": 82,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b17",
+          "text": "Is anyone watching?",
+          "start_sec": 39.8,
+          "end_sec": 41.5,
+          "start_frame": 22828,
+          "end_frame": 22879,
+          "frames": 51,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b18",
+          "text": "What does it cost if you do it?",
+          "start_sec": 41.5,
+          "end_sec": 43.44,
+          "start_frame": 22879,
+          "end_frame": 22937,
+          "frames": 58,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b19",
+          "text": "And who around you would say \"don't\"?",
+          "start_sec": 43.44,
+          "end_sec": 46.68,
+          "start_frame": 22937,
+          "end_frame": 23034,
+          "frames": 97,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b20",
+          "text": "Think about the Fast and Furious drivers.",
+          "start_sec": 46.68,
+          "end_sec": 48.84,
+          "start_frame": 23034,
+          "end_frame": 23099,
+          "frames": 65,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b21",
+          "text": "They already had the car.",
+          "start_sec": 48.84,
+          "end_sec": 50.34,
+          "start_frame": 23099,
+          "end_frame": 23144,
+          "frames": 45,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b22",
+          "text": "They were already on an empty road at night.",
+          "start_sec": 50.34,
+          "end_sec": 52.98,
+          "start_frame": 23144,
+          "end_frame": 23223,
+          "frames": 79,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b23",
+          "text": "The worst thing that could happen was a ticket.",
+          "start_sec": 52.98,
+          "end_sec": 55.36,
+          "start_frame": 23223,
+          "end_frame": 23295,
+          "frames": 72,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b24",
+          "text": "The room was dry, so the spark caught.",
+          "start_sec": 55.36,
+          "end_sec": 58.52,
+          "start_frame": 23295,
+          "end_frame": 23390,
+          "frames": 95,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b25",
+          "text": "Think about the Ugandan students.",
+          "start_sec": 58.52,
+          "end_sec": 60.58,
+          "start_frame": 23390,
+          "end_frame": 23451,
+          "frames": 61,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b26",
+          "text": "The exam was days away.",
+          "start_sec": 60.58,
+          "end_sec": 62.24,
+          "start_frame": 23451,
+          "end_frame": 23501,
+          "frames": 50,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b27",
+          "text": "They were already in school.",
+          "start_sec": 62.24,
+          "end_sec": 63.8,
+          "start_frame": 23501,
+          "end_frame": 23548,
+          "frames": 47,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b28",
+          "text": "The spark had somewhere to go.",
+          "start_sec": 63.8,
+          "end_sec": 66.52,
+          "start_frame": 23548,
+          "end_frame": 23630,
+          "frames": 82,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b29",
+          "text": "Most kids who play GTA live in a damp room.",
+          "start_sec": 66.52,
+          "end_sec": 70.0,
+          "start_frame": 23630,
+          "end_frame": 23734,
+          "frames": 104,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b30",
+          "text": "No gun in reach.",
+          "start_sec": 70.0,
+          "end_sec": 71.36,
+          "start_frame": 23734,
+          "end_frame": 23775,
+          "frames": 41,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b31",
+          "text": "Parents who notice.",
+          "start_sec": 71.36,
+          "end_sec": 72.62,
+          "start_frame": 23775,
+          "end_frame": 23813,
+          "frames": 38,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b32",
+          "text": "A future they don't want to lose.",
+          "start_sec": 72.62,
+          "end_sec": 74.86,
+          "start_frame": 23813,
+          "end_frame": 23880,
+          "frames": 67,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b33",
+          "text": "So the spark just goes out.",
+          "start_sec": 74.86,
+          "end_sec": 77.3,
+          "start_frame": 23880,
+          "end_frame": 23953,
+          "frames": 73,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b34",
+          "text": "Now let's go back to that house in Tennessee.",
+          "start_sec": 77.3,
+          "end_sec": 80.06,
+          "start_frame": 23953,
+          "end_frame": 24036,
+          "frames": 83,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_10_b35",
+          "text": "Because that room was very, very dry.",
+          "start_sec": 80.06,
+          "end_sec": 83.71,
+          "start_frame": 24036,
+          "end_frame": 24145,
+          "frames": 109,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_11",
+      "title": "The room in Tennessee",
+      "wav": "public/audio/vo/scene_11.wav",
+      "seconds": 109.12,
+      "start_frame": 24145,
+      "frames": 3274,
+      "beats": [
+        {
+          "id": "scene_11_b01",
+          "text": "The boys were stepbrothers,",
+          "start_sec": 0.0,
+          "end_sec": 2.6,
+          "start_frame": 24145,
+          "end_frame": 24223,
+          "frames": 78,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b02",
+          "text": "Josh and Will Buckner, from a town called Newport.",
+          "start_sec": 2.6,
+          "end_sec": 5.86,
+          "start_frame": 24223,
+          "end_frame": 24321,
+          "frames": 98,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b03",
+          "text": "Josh's mother had died of heart failure when he was eleven.",
+          "start_sec": 5.86,
+          "end_sec": 8.96,
+          "start_frame": 24321,
+          "end_frame": 24414,
+          "frames": 93,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b04",
+          "text": "His father, Wayne, once found him curled up in a closet, crying, asking for his mom.",
+          "start_sec": 8.96,
+          "end_sec": 13.88,
+          "start_frame": 24414,
+          "end_frame": 24561,
+          "frames": 147,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b05",
+          "text": "There was a big black sign on his bedroom wall.",
+          "start_sec": 13.88,
+          "end_sec": 16.76,
+          "start_frame": 24561,
+          "end_frame": 24648,
+          "frames": 87,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b06",
+          "text": "It said Go Away.",
+          "start_sec": 16.76,
+          "end_sec": 19.12,
+          "start_frame": 24648,
+          "end_frame": 24719,
+          "frames": 71,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b07",
+          "text": "That year, he failed seventh grade.",
+          "start_sec": 19.12,
+          "end_sec": 21.92,
+          "start_frame": 24719,
+          "end_frame": 24803,
+          "frames": 84,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b08",
+          "text": "Will had been born premature.",
+          "start_sec": 21.92,
+          "end_sec": 23.7,
+          "start_frame": 24803,
+          "end_frame": 24856,
+          "frames": 53,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b09",
+          "text": "His biological father had wanted very little to do with him.",
+          "start_sec": 23.7,
+          "end_sec": 26.82,
+          "start_frame": 24856,
+          "end_frame": 24950,
+          "frames": 94,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b10",
+          "text": "At school, teachers described him as a loner.",
+          "start_sec": 26.82,
+          "end_sec": 29.96,
+          "start_frame": 24950,
+          "end_frame": 25044,
+          "frames": 94,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b11",
+          "text": "Wayne owned twenty-two caliber rifles.",
+          "start_sec": 29.96,
+          "end_sec": 32.82,
+          "start_frame": 25044,
+          "end_frame": 25130,
+          "frames": 86,
+          "whisper_match": 0.67
+        },
+        {
+          "id": "scene_11_b12",
+          "text": "He kept them in the closet of his bedroom.",
+          "start_sec": 32.82,
+          "end_sec": 34.96,
+          "start_frame": 25130,
+          "end_frame": 25194,
+          "frames": 64,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b13",
+          "text": "He'd once caught the boys cleaning them in there.",
+          "start_sec": 34.96,
+          "end_sec": 37.18,
+          "start_frame": 25194,
+          "end_frame": 25260,
+          "frames": 66,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b14",
+          "text": "He grounded them, and started locking his bedroom door when he went out.",
+          "start_sec": 37.18,
+          "end_sec": 41.46,
+          "start_frame": 25260,
+          "end_frame": 25389,
+          "frames": 129,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b15",
+          "text": "But on that night, the parents were home, watching TV.",
+          "start_sec": 41.46,
+          "end_sec": 45.08,
+          "start_frame": 25389,
+          "end_frame": 25497,
+          "frames": 108,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b16",
+          "text": "And across the street from the house,",
+          "start_sec": 45.08,
+          "end_sec": 46.84,
+          "start_frame": 25497,
+          "end_frame": 25550,
+          "frames": 53,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b17",
+          "text": "a trail led down to a creek and up a hill that looked straight",
+          "start_sec": 46.84,
+          "end_sec": 51.24,
+          "start_frame": 25550,
+          "end_frame": 25682,
+          "frames": 132,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b18",
+          "text": "over Interstate 40.",
+          "start_sec": 51.24,
+          "end_sec": 53.52,
+          "start_frame": 25682,
+          "end_frame": 25751,
+          "frames": 69,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b19",
+          "text": "According to the most detailed account of that night,",
+          "start_sec": 53.52,
+          "end_sec": 55.92,
+          "start_frame": 25751,
+          "end_frame": 25823,
+          "frames": 72,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b20",
+          "text": "after a few rounds of Grand Theft Auto 3, Josh got bored,",
+          "start_sec": 55.92,
+          "end_sec": 60.42,
+          "start_frame": 25823,
+          "end_frame": 25958,
+          "frames": 135,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b21",
+          "text": "And he suggested doing it for real.",
+          "start_sec": 60.42,
+          "end_sec": 64.2,
+          "start_frame": 25958,
+          "end_frame": 26071,
+          "frames": 113,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b22",
+          "text": "Grief.",
+          "start_sec": 64.2,
+          "end_sec": 65.72,
+          "start_frame": 26071,
+          "end_frame": 26117,
+          "frames": 46,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b23",
+          "text": "Loneliness.",
+          "start_sec": 65.72,
+          "end_sec": 66.82,
+          "start_frame": 26117,
+          "end_frame": 26150,
+          "frames": 33,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b24",
+          "text": "Guns in a closet.",
+          "start_sec": 66.82,
+          "end_sec": 68.2,
+          "start_frame": 26150,
+          "end_frame": 26191,
+          "frames": 41,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b25",
+          "text": "A highway behind the house.",
+          "start_sec": 68.2,
+          "end_sec": 70.26,
+          "start_frame": 26191,
+          "end_frame": 26253,
+          "frames": 62,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b26",
+          "text": "Nobody checking.",
+          "start_sec": 70.26,
+          "end_sec": 71.66,
+          "start_frame": 26253,
+          "end_frame": 26295,
+          "frames": 42,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b27",
+          "text": "And one very specific idea.",
+          "start_sec": 71.66,
+          "end_sec": 75.16,
+          "start_frame": 26295,
+          "end_frame": 26400,
+          "frames": 105,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b28",
+          "text": "A judge later found the boys had acted recklessly, but without intent to kill.",
+          "start_sec": 75.16,
+          "end_sec": 80.06,
+          "start_frame": 26400,
+          "end_frame": 26547,
+          "frames": 147,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b29",
+          "text": "They pleaded guilty to reckless homicide and other charges and went to juvenile",
+          "start_sec": 80.06,
+          "end_sec": 84.28,
+          "start_frame": 26547,
+          "end_frame": 26673,
+          "frames": 126,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b30",
+          "text": "detention.",
+          "start_sec": 84.28,
+          "end_sec": 85.6,
+          "start_frame": 26673,
+          "end_frame": 26713,
+          "frames": 40,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b31",
+          "text": "Aaron Hamill's family and Kim Bede sued the game's makers for 246",
+          "start_sec": 85.6,
+          "end_sec": 90.0,
+          "start_frame": 26713,
+          "end_frame": 26845,
+          "frames": 132,
+          "whisper_match": 0.94
+        },
+        {
+          "id": "scene_11_b32",
+          "text": "million dollars.",
+          "start_sec": 90.0,
+          "end_sec": 91.68,
+          "start_frame": 26845,
+          "end_frame": 26895,
+          "frames": 50,
+          "whisper_match": 0.94
+        },
+        {
+          "id": "scene_11_b33",
+          "text": "The case was dropped after it was moved to federal court.",
+          "start_sec": 91.68,
+          "end_sec": 95.3,
+          "start_frame": 26895,
+          "end_frame": 27004,
+          "frames": 109,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b34",
+          "text": "The game didn't build that room.",
+          "start_sec": 95.3,
+          "end_sec": 98.06,
+          "start_frame": 27004,
+          "end_frame": 27087,
+          "frames": 83,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b35",
+          "text": "But it's hard to argue it didn't hand them the spark.",
+          "start_sec": 98.06,
+          "end_sec": 101.74,
+          "start_frame": 27087,
+          "end_frame": 27197,
+          "frames": 110,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b36",
+          "text": "Which brings us back to Grand Theft Auto Six.",
+          "start_sec": 101.74,
+          "end_sec": 104.32,
+          "start_frame": 27197,
+          "end_frame": 27275,
+          "frames": 78,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_11_b37",
+          "text": "Because it's a far more vivid world than anything those boys ever played.",
+          "start_sec": 104.32,
+          "end_sec": 109.12,
+          "start_frame": 27275,
+          "end_frame": 27419,
+          "frames": 144,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_12",
+      "title": "What GTA Six puts on the screen",
+      "wav": "public/audio/vo/scene_12.wav",
+      "seconds": 115.57,
+      "start_frame": 27419,
+      "frames": 3467,
+      "beats": [
+        {
+          "id": "scene_12_b01",
+          "text": "GTA 6 is set in Vice City,",
+          "start_sec": 0.0,
+          "end_sec": 3.52,
+          "start_frame": 27419,
+          "end_frame": 27525,
+          "frames": 106,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b02",
+          "text": "Rockstar's version of Miami,",
+          "start_sec": 3.52,
+          "end_sec": 5.1,
+          "start_frame": 27525,
+          "end_frame": 27572,
+          "frames": 47,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b03",
+          "text": "and it's the most detailed,",
+          "start_sec": 5.1,
+          "end_sec": 6.74,
+          "start_frame": 27572,
+          "end_frame": 27621,
+          "frames": 49,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b04",
+          "text": "most lifelike world the series has ever built.",
+          "start_sec": 6.74,
+          "end_sec": 10.12,
+          "start_frame": 27621,
+          "end_frame": 27723,
+          "frames": 102,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b05",
+          "text": "Common Sense Media, the parents' review site, rates it eighteen plus.",
+          "start_sec": 10.12,
+          "end_sec": 13.6,
+          "start_frame": 27723,
+          "end_frame": 27827,
+          "frames": 104,
+          "whisper_match": 0.82
+        },
+        {
+          "id": "scene_12_b06",
+          "text": "The official US rating warns of strong sexual content,",
+          "start_sec": 13.6,
+          "end_sec": 17.7,
+          "start_frame": 27827,
+          "end_frame": 27950,
+          "frames": 123,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b07",
+          "text": "drug use, and violence that can get very graphic.",
+          "start_sec": 17.7,
+          "end_sec": 21.68,
+          "start_frame": 27950,
+          "end_frame": 28069,
+          "frames": 119,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b08",
+          "text": "For an adult, that's a choice.",
+          "start_sec": 21.68,
+          "end_sec": 23.5,
+          "start_frame": 28069,
+          "end_frame": 28124,
+          "frames": 55,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b09",
+          "text": "It's fiction, made for grown -ups,",
+          "start_sec": 23.5,
+          "end_sec": 25.04,
+          "start_frame": 28124,
+          "end_frame": 28170,
+          "frames": 46,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b10",
+          "text": "and most of them will finish it and go to work on Monday.",
+          "start_sec": 25.04,
+          "end_sec": 29.3,
+          "start_frame": 28170,
+          "end_frame": 28298,
+          "frames": 128,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b11",
+          "text": "But remember the room.",
+          "start_sec": 29.3,
+          "end_sec": 31.82,
+          "start_frame": 28298,
+          "end_frame": 28374,
+          "frames": 76,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b12",
+          "text": "Around the world, the World Health Organization says roughly one in four women who've had a partner",
+          "start_sec": 31.82,
+          "end_sec": 36.82,
+          "start_frame": 28374,
+          "end_frame": 28524,
+          "frames": 150,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b13",
+          "text": "has been physically or",
+          "start_sec": 36.82,
+          "end_sec": 38.32,
+          "start_frame": 28524,
+          "end_frame": 28569,
+          "frames": 45,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b14",
+          "text": "sexually hurt by that partner at least once.",
+          "start_sec": 38.32,
+          "end_sec": 41.28,
+          "start_frame": 28569,
+          "end_frame": 28657,
+          "frames": 88,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b15",
+          "text": "And the WHO lists one thing as a risk factor for becoming an abuser later in",
+          "start_sec": 41.28,
+          "end_sec": 45.98,
+          "start_frame": 28657,
+          "end_frame": 28798,
+          "frames": 141,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b16",
+          "text": "life.",
+          "start_sec": 45.98,
+          "end_sec": 47.02,
+          "start_frame": 28798,
+          "end_frame": 28830,
+          "frames": 32,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b17",
+          "text": "Growing up watching violence at home.",
+          "start_sec": 47.02,
+          "end_sec": 50.78,
+          "start_frame": 28830,
+          "end_frame": 28942,
+          "frames": 112,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b18",
+          "text": "Picture a boy growing up in that room.",
+          "start_sec": 50.78,
+          "end_sec": 53.94,
+          "start_frame": 28942,
+          "end_frame": 29037,
+          "frames": 95,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b19",
+          "text": "For him, violence against women isn't a movie scene.",
+          "start_sec": 53.94,
+          "end_sec": 56.9,
+          "start_frame": 29037,
+          "end_frame": 29126,
+          "frames": 89,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b20",
+          "text": "It's Tuesday.",
+          "start_sec": 56.9,
+          "end_sec": 59.66,
+          "start_frame": 29126,
+          "end_frame": 29209,
+          "frames": 83,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b21",
+          "text": "Researchers can't prove a game turns anyone into an abuser.",
+          "start_sec": 59.66,
+          "end_sec": 63.46,
+          "start_frame": 29209,
+          "end_frame": 29323,
+          "frames": 114,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b22",
+          "text": "But it's worth asking a different question.",
+          "start_sec": 63.46,
+          "end_sec": 65.54,
+          "start_frame": 29323,
+          "end_frame": 29385,
+          "frames": 62,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b23",
+          "text": "For that boy, is anything on his screens pushing back?",
+          "start_sec": 65.54,
+          "end_sec": 69.36,
+          "start_frame": 29385,
+          "end_frame": 29500,
+          "frames": 115,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b24",
+          "text": "Or is everything he watches,",
+          "start_sec": 69.36,
+          "end_sec": 71.04,
+          "start_frame": 29500,
+          "end_frame": 29550,
+          "frames": 50,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b25",
+          "text": "from games to films to the clips in his feed, telling him the same story?",
+          "start_sec": 71.04,
+          "end_sec": 75.48,
+          "start_frame": 29550,
+          "end_frame": 29683,
+          "frames": 133,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b26",
+          "text": "Women as props.",
+          "start_sec": 75.48,
+          "end_sec": 76.84,
+          "start_frame": 29683,
+          "end_frame": 29724,
+          "frames": 41,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b27",
+          "text": "Violence as power.",
+          "start_sec": 76.84,
+          "end_sec": 78.28,
+          "start_frame": 29724,
+          "end_frame": 29767,
+          "frames": 43,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b28",
+          "text": "No as the start of a chase.",
+          "start_sec": 78.28,
+          "end_sec": 80.42,
+          "start_frame": 29767,
+          "end_frame": 29832,
+          "frames": 65,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b29",
+          "text": "If nothing on the screen is fighting the room, that's the room where a spark has the best",
+          "start_sec": 80.42,
+          "end_sec": 85.34,
+          "start_frame": 29832,
+          "end_frame": 29979,
+          "frames": 147,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b30",
+          "text": "chance to catch.",
+          "start_sec": 85.34,
+          "end_sec": 86.72,
+          "start_frame": 29979,
+          "end_frame": 30021,
+          "frames": 42,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b31",
+          "text": "And it's also why panic gets it wrong so often.",
+          "start_sec": 86.72,
+          "end_sec": 89.82,
+          "start_frame": 30021,
+          "end_frame": 30114,
+          "frames": 93,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b32",
+          "text": "In 2019, before the movie Joker opened,",
+          "start_sec": 89.82,
+          "end_sec": 92.64,
+          "start_frame": 30114,
+          "end_frame": 30198,
+          "frames": 84,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b33",
+          "text": "the US Army warned soldiers about possible shootings at screenings,",
+          "start_sec": 92.64,
+          "end_sec": 96.56,
+          "start_frame": 30198,
+          "end_frame": 30316,
+          "frames": 118,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b34",
+          "text": "and police stood guard outside cinemas.",
+          "start_sec": 96.56,
+          "end_sec": 99.36,
+          "start_frame": 30316,
+          "end_frame": 30400,
+          "frames": 84,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b35",
+          "text": "Nothing happened.",
+          "start_sec": 99.36,
+          "end_sec": 101.06,
+          "start_frame": 30400,
+          "end_frame": 30451,
+          "frames": 51,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b36",
+          "text": "And in 1973, Stanley Kubrick pulled his own film,",
+          "start_sec": 101.06,
+          "end_sec": 104.5,
+          "start_frame": 30451,
+          "end_frame": 30554,
+          "frames": 103,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b37",
+          "text": "A Clockwork Orange, from British cinemas after reports of copycat violence.",
+          "start_sec": 104.5,
+          "end_sec": 109.16,
+          "start_frame": 30554,
+          "end_frame": 30694,
+          "frames": 140,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b38",
+          "text": "It stayed out of UK cinemas until after he died.",
+          "start_sec": 109.16,
+          "end_sec": 112.66,
+          "start_frame": 30694,
+          "end_frame": 30799,
+          "frames": 105,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_12_b39",
+          "text": "Same idea, very different rooms.",
+          "start_sec": 112.66,
+          "end_sec": 115.57,
+          "start_frame": 30799,
+          "end_frame": 30886,
+          "frames": 87,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_13",
+      "title": "When a show is the cure",
+      "wav": "public/audio/vo/scene_13.wav",
+      "seconds": 51.41,
+      "start_frame": 30886,
+      "frames": 1542,
+      "beats": [
+        {
+          "id": "scene_13_b01",
+          "text": "So, should games like this be banned?",
+          "start_sec": 0.0,
+          "end_sec": 2.66,
+          "start_frame": 30886,
+          "end_frame": 30966,
+          "frames": 80,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b02",
+          "text": "No.",
+          "start_sec": 2.66,
+          "end_sec": 3.22,
+          "start_frame": 30966,
+          "end_frame": 30983,
+          "frames": 17,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b03",
+          "text": "And almost no one who studies this says they should.",
+          "start_sec": 3.22,
+          "end_sec": 6.64,
+          "start_frame": 30983,
+          "end_frame": 31085,
+          "frames": 102,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b04",
+          "text": "Adults get to play adult games and watch adult films.",
+          "start_sec": 6.64,
+          "end_sec": 9.64,
+          "start_frame": 31085,
+          "end_frame": 31175,
+          "frames": 90,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b05",
+          "text": "That's what the rating is for.",
+          "start_sec": 9.64,
+          "end_sec": 11.44,
+          "start_frame": 31175,
+          "end_frame": 31229,
+          "frames": 54,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b06",
+          "text": "But in 2025, something interesting happened in Britain.",
+          "start_sec": 11.44,
+          "end_sec": 14.66,
+          "start_frame": 31229,
+          "end_frame": 31326,
+          "frames": 97,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b07",
+          "text": "A Netflix drama called Adolescence,",
+          "start_sec": 14.66,
+          "end_sec": 17.12,
+          "start_frame": 31326,
+          "end_frame": 31400,
+          "frames": 74,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b08",
+          "text": "about a 13 -year -old boy pulled into online misogyny,",
+          "start_sec": 17.12,
+          "end_sec": 20.16,
+          "start_frame": 31400,
+          "end_frame": 31491,
+          "frames": 91,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b09",
+          "text": "became one of the most talked -about shows in the world.",
+          "start_sec": 20.16,
+          "end_sec": 22.7,
+          "start_frame": 31491,
+          "end_frame": 31567,
+          "frames": 76,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b10",
+          "text": "And the British government backed a plan to make it available to every secondary school in the UK",
+          "start_sec": 22.7,
+          "end_sec": 27.44,
+          "start_frame": 31567,
+          "end_frame": 31709,
+          "frames": 142,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b11",
+          "text": "for free.",
+          "start_sec": 27.44,
+          "end_sec": 28.62,
+          "start_frame": 31709,
+          "end_frame": 31745,
+          "frames": 36,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b12",
+          "text": "Prime Minister Keir Starmer said he watched it with his own teenage kids.",
+          "start_sec": 28.62,
+          "end_sec": 32.88,
+          "start_frame": 31745,
+          "end_frame": 31872,
+          "frames": 127,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b13",
+          "text": "Think about that.",
+          "start_sec": 32.88,
+          "end_sec": 33.9,
+          "start_frame": 31872,
+          "end_frame": 31903,
+          "frames": 31,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b14",
+          "text": "The same power everyone fears,",
+          "start_sec": 33.9,
+          "end_sec": 36.02,
+          "start_frame": 31903,
+          "end_frame": 31967,
+          "frames": 64,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b15",
+          "text": "a screen putting an idea into a young person's head,",
+          "start_sec": 36.02,
+          "end_sec": 39.14,
+          "start_frame": 31967,
+          "end_frame": 32060,
+          "frames": 93,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b16",
+          "text": "used on purpose,",
+          "start_sec": 39.14,
+          "end_sec": 40.72,
+          "start_frame": 32060,
+          "end_frame": 32108,
+          "frames": 48,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b17",
+          "text": "in a classroom, with a teacher in the room to talk about it.",
+          "start_sec": 40.72,
+          "end_sec": 44.08,
+          "start_frame": 32108,
+          "end_frame": 32208,
+          "frames": 100,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b18",
+          "text": "That's the whole debate in one picture.",
+          "start_sec": 44.08,
+          "end_sec": 46.74,
+          "start_frame": 32208,
+          "end_frame": 32288,
+          "frames": 80,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b19",
+          "text": "The screen isn't good or evil.",
+          "start_sec": 46.74,
+          "end_sec": 48.68,
+          "start_frame": 32288,
+          "end_frame": 32346,
+          "frames": 58,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b20",
+          "text": "It's a spark.",
+          "start_sec": 48.68,
+          "end_sec": 49.92,
+          "start_frame": 32346,
+          "end_frame": 32384,
+          "frames": 38,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_13_b21",
+          "text": "The room decides.",
+          "start_sec": 49.92,
+          "end_sec": 51.41,
+          "start_frame": 32384,
+          "end_frame": 32428,
+          "frames": 44,
+          "whisper_match": 1.0
+        }
+      ]
+    },
+    {
+      "scene": "scene_14",
+      "title": "What the boy said",
+      "wav": "public/audio/vo/scene_14.wav",
+      "seconds": 63.03,
+      "start_frame": 32428,
+      "frames": 1891,
+      "beats": [
+        {
+          "id": "scene_14_b01",
+          "text": "Years after that night in Tennessee, Will Buckner said something to his mother.",
+          "start_sec": 0.0,
+          "end_sec": 4.64,
+          "start_frame": 32428,
+          "end_frame": 32567,
+          "frames": 139,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b02",
+          "text": "The game didn't reprogram our minds.",
+          "start_sec": 4.64,
+          "end_sec": 7.0,
+          "start_frame": 32567,
+          "end_frame": 32638,
+          "frames": 71,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b03",
+          "text": "And he's right.",
+          "start_sec": 7.0,
+          "end_sec": 8.2,
+          "start_frame": 32638,
+          "end_frame": 32674,
+          "frames": 36,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b04",
+          "text": "It didn't.",
+          "start_sec": 8.2,
+          "end_sec": 9.12,
+          "start_frame": 32674,
+          "end_frame": 32702,
+          "frames": 28,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b05",
+          "text": "No game rewired those boys into killers.",
+          "start_sec": 9.12,
+          "end_sec": 11.74,
+          "start_frame": 32702,
+          "end_frame": 32780,
+          "frames": 78,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b06",
+          "text": "The scientists are right about that, too.",
+          "start_sec": 11.74,
+          "end_sec": 13.66,
+          "start_frame": 32780,
+          "end_frame": 32838,
+          "frames": 58,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b07",
+          "text": "But a game doesn't need to reprogram anyone.",
+          "start_sec": 13.66,
+          "end_sec": 16.7,
+          "start_frame": 32838,
+          "end_frame": 32929,
+          "frames": 91,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b08",
+          "text": "It just needs to hand a bored,",
+          "start_sec": 16.7,
+          "end_sec": 19.16,
+          "start_frame": 32929,
+          "end_frame": 33003,
+          "frames": 74,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b09",
+          "text": "hurting kid a picture of what to do next.",
+          "start_sec": 19.16,
+          "end_sec": 21.82,
+          "start_frame": 33003,
+          "end_frame": 33083,
+          "frames": 80,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b10",
+          "text": "And then the room does the rest.",
+          "start_sec": 21.82,
+          "end_sec": 23.88,
+          "start_frame": 33083,
+          "end_frame": 33144,
+          "frames": 61,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b11",
+          "text": "So the real question was never,",
+          "start_sec": 23.88,
+          "end_sec": 26.1,
+          "start_frame": 33144,
+          "end_frame": 33211,
+          "frames": 67,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b12",
+          "text": "is GTA dangerous? It's what room is this screen",
+          "start_sec": 26.1,
+          "end_sec": 30.02,
+          "start_frame": 33211,
+          "end_frame": 33329,
+          "frames": 118,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b13",
+          "text": "landing in? For most of us, it's a safe one.",
+          "start_sec": 30.02,
+          "end_sec": 33.02,
+          "start_frame": 33329,
+          "end_frame": 33419,
+          "frames": 90,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b14",
+          "text": "For a few kids, it isn't.",
+          "start_sec": 33.02,
+          "end_sec": 35.2,
+          "start_frame": 33419,
+          "end_frame": 33484,
+          "frames": 65,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b15",
+          "text": "And for the youngest ones who still believe Superman can fly,",
+          "start_sec": 35.2,
+          "end_sec": 38.88,
+          "start_frame": 33484,
+          "end_frame": 33594,
+          "frames": 110,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b16",
+          "text": "there's no room safe enough yet.",
+          "start_sec": 38.88,
+          "end_sec": 41.3,
+          "start_frame": 33594,
+          "end_frame": 33667,
+          "frames": 73,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b17",
+          "text": "That's not a reason to fear screens.",
+          "start_sec": 41.3,
+          "end_sec": 43.28,
+          "start_frame": 33667,
+          "end_frame": 33726,
+          "frames": 59,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b18",
+          "text": "It's a reason to pay attention to what our kids are watching,",
+          "start_sec": 43.28,
+          "end_sec": 46.16,
+          "start_frame": 33726,
+          "end_frame": 33813,
+          "frames": 87,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b19",
+          "text": "and who's in the room when they watch it.",
+          "start_sec": 46.16,
+          "end_sec": 48.84,
+          "start_frame": 33813,
+          "end_frame": 33893,
+          "frames": 80,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b20",
+          "text": "Aaron Hamel was just driving down a highway on a summer night.",
+          "start_sec": 48.84,
+          "end_sec": 52.08,
+          "start_frame": 33893,
+          "end_frame": 33990,
+          "frames": 97,
+          "whisper_match": 0.92
+        },
+        {
+          "id": "scene_14_b21",
+          "text": "He never got where he was going.",
+          "start_sec": 52.08,
+          "end_sec": 53.56,
+          "start_frame": 33990,
+          "end_frame": 34035,
+          "frames": 45,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b22",
+          "text": "So, tell me in the comments.",
+          "start_sec": 53.56,
+          "end_sec": 55.82,
+          "start_frame": 34035,
+          "end_frame": 34103,
+          "frames": 68,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b23",
+          "text": "What movie, show or game changed something real in your life?",
+          "start_sec": 55.82,
+          "end_sec": 59.94,
+          "start_frame": 34103,
+          "end_frame": 34226,
+          "frames": 123,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b24",
+          "text": "For better, or for worse.",
+          "start_sec": 59.94,
+          "end_sec": 62.18,
+          "start_frame": 34226,
+          "end_frame": 34293,
+          "frames": 67,
+          "whisper_match": 1.0
+        },
+        {
+          "id": "scene_14_b25",
+          "text": "See you in the next one.",
+          "start_sec": 62.18,
+          "end_sec": 63.03,
+          "start_frame": 34293,
+          "end_frame": 34319,
+          "frames": 26,
+          "whisper_match": 1.0
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
